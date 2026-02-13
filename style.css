@@ -1,0 +1,116 @@
+h1{
+    color: black;background-color: aquamarine;font-size: 40px;text-align: center;
+}
+p{
+    color: blueviolet;background-color: blanchedalmond;font-size: 10px;text-align: justify;
+}
+body{
+    background-color: rgb(48, 6, 9);
+}
+img{
+    margin-left: 110px;margin-top: 50px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+css notes */
+/* types of selectors
+type : it selects element using tag name
+attribute : it selects element based on attribute, square brackets are used []
+class : it selects element based on class, it is represented by .
+id : it selects element based on id attribute, it is represented by #
+universal : it selects all elements, it is represented by *
+pseudo class selector : it selects element based on special state
+special state -- when mouse is over the link, when link is visited
+special state : hover, visited
+combinator selector : it selects element based on combination of selectors */
+/* h1{
+            color: blue;
+            background-color: yellow;
+            font-size: 40px;
+            text-align: center;
+            border: 2px solid red;
+        }
+       a[href="https://www.google.com"] {
+            color: green;
+            font-size: 30px;
+            text-decoration: none;
+        } */
+                 /* #para1{
+            color: blue;
+            background-color: yellow;
+            font-size: 20px;
+            text-align: center;
+        }
+        #para2{
+            color: blueviolet;
+            background-color: blanchedalmond;
+            font-size: 10px;
+            text-align: justify;
+        } */
+/* 
+          .para{
+            color: blue;
+            font-size: 20px;
+            background-color: lightgrey;
+        } */
+
+                /* h1:hover{
+            color: blue;
+            background-color: yellow;
+            font-size: 50px;
+            text-align: center;
+        } */
+
+
+
+
+
+/* css properties */
+/* color : it is used to set the color of text
+background-color : it is used to set the background color of element
+font-size : it is used to set the font size of text
+font-style : it is used to set the style of font
+font-weight : it is used to set the weight of font
+font-family : it is used to set the font of text 
+text-align : it is used to set the horizontal alignment of text
+margin : it is used to set the margin space around elements
+padding : it is used to set the padding space inside elements
+border : it is used to set the border around elements
+text-decoration : it is used to set the decoration of text
+text-transform : it is used to set the case of text
+letter-spacing : it is used to set the space between letters
+word-spacing : it is used to set the space between words
+line-height : it is used to set the height of lines
+

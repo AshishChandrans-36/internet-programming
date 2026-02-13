@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // DOM : Document Object Model, It is tree like structure where every HTML element is represented as an object. JAVASCRIPT use DOM to manipulate HTML elements. 
+        /* DOM Structure:
+            Document
+                |
+              HTML
+             /    \
+          HEAD    BODY
+         /   \     /  \
+       TITLE  META  DIV  P
+        */    
+       function changeColor(){
+        document.getElementById("h1").style.color = "red";
+        document.getElementById("h1").style.backgroundColor = "yellow";
+        document.body.style.backgroundColor = "pink";
+        document.getElementById("h1").innerHTML = "<i>Hi, this is Ashi<i>";
+       }
+
+    </script>
+</head>
+<body>
+    <h1 id="h1">Welcome to DOM Manipulation</h1>
+    <button onclick="changeColor()">click here</button>
+
+</body>
+</html>

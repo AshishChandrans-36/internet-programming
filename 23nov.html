@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // form events are the actions that happens in web browerser like ; clicking, form submitting etc.
+        // onsubmit , onfocus , onblur , onchange
+        // form validation check the correct info or not.
+        function validate_form(){
+         let Name = document.getElementById("Name").value;
+         let MobileNumber = document.getElementById("Mobile Number").value;
+         let Password = document.getElementById("Password").value;
+         let ConfirmPassword = document.getElementById("Confirm Password").value;
+         if(Name == "" || MobileNumber == "" || Password == "" || ConfirmPassword == ""){
+            alert("All fields are required");
+            return false;
+         }
+         else if(MobileNumber.length != 10){
+            alert("Mobile Number must be 10 digits");
+            return false;
+         }
+         else if(Password != ConfirmPassword){
+            alert("Password and Confirm Password must be same");
+            return false;
+         }
+         else{
+            alert("Form submitted successfully");
+            return true;
+         }}
+
+    </script>
+</head>
+<body>
+    <h1><b>Student Registration Form</b></h1><br>
+        <form onsubmit="return validate_form()">
+        <label for="Name">Name:</label><br>
+        <input type="text" id="Name" name="Name">
+        <br><br>
+        <label for="Mobile Number">Mobile Number:</label><br>
+        <input type="text" id="Mobile Number" name="Mobile Number">
+        <br><br>
+        <label for="Password">Password:</label><br>
+        <input type="password" id="Password" name="Password">
+        <br><br>
+        <label for="Confirm Password">Confirm Password:</label><br>
+        <input type="password" id="Confirm Password" name="Confirm Password">
+        <br><br>
+        <button>Submit</button>
+    </form>
+</body>
+</html>
